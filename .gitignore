@@ -1,0 +1,16 @@
+.dart_tool/
+.packages
+build/
+coverage/
+.env
+*.key
+*.pem
+*.zip
+*.mp4
+*.mkv
+*.mov
+*.avi
+windows/flutter/ephemeral/
+backend/data.json
+.flutter-plugins
+.flutter-plugins-dependencies
